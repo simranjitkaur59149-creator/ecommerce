@@ -1,0 +1,23 @@
+
+table{
+    border-collapse: collapse;
+    width: 100%;
+}
+td,th
+{
+    padding: 5px;
+    text-align: center;
+}
+table img
+{
+    width:80px;
+    margin: 0 auto;
+  
+}
+/* .empty-cart
+{
+    width: 5%;
+height: 5%;
+    margin: 0 auto;
+    opacity: .3;
+} */
